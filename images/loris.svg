@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220">
+  <title>LORIS</title>
+  <rect width="320" height="220" fill="#eaf6f2"/>
+  <g fill="none" stroke="#cbe7df" stroke-width="2">
+    <path d="M-10 62Q44 95 90 54T190 44T330 32M-10 75Q44 108 90 67T190 57T330 45"/>
+    <path d="M-10 185Q44 152 90 193T190 203T330 215M-10 172Q44 139 90 180T190 190T330 202"/>
+  </g>
+  <g transform="translate(160 81)">
+    <g id="ear">
+      <ellipse cx="-57" cy="-23" rx="16" ry="19" fill="#76543c" transform="rotate(-24 -57 -23)"/>
+      <ellipse cx="-56" cy="-22" rx="11" ry="13" fill="#bd8562"/>
+    </g>
+    <use href="#ear" transform="scale(-1 1)"/>
+    <path fill="#bd895b" d="M-67 13Q-66-39-22-51L-26-56L-7-53L-11-60L8-54Q62-49 67 13Q68 56 0 59Q-68 56-67 13"/>
+    <path fill="#fff2d9" d="M-64 13Q-62-38-22-35Q-7-34 0-24Q7-34 22-35Q62-38 64 13Q66 54 0 59Q-66 54-64 13"/>
+    <path fill="#75503b" d="M-17-53Q0-48 17-53Q6-34 5-8H-5Q-6-34-17-53"/>
+    <g id="eye" transform="rotate(-10 -30 1)">
+      <path fill="#70503c" d="M-55 6Q-55-22-28-29Q-2-35-3 5Q-4 28-29 32Q-54 29-55 6"/>
+      <circle cx="-28" cy="4" r="20" fill="#362b29"/>
+      <circle cx="-28" cy="4" r="17.5" fill="#d49b50"/>
+      <circle cx="-28" cy="2" r="14.8" fill="#20222a"/>
+      <circle cx="-34" cy="-4" r="5.1" fill="white"/>
+      <circle cx="-21" cy="8" r="2.3" fill="#fff2d9"/>
+    </g>
+    <use href="#eye" transform="scale(-1 1)"/>
+    <path fill="#302727" d="M-8 20C-9 15 9 15 8 20Q0 32-8 20"/>
+    <path d="M0 24Q-3 32-9 29M0 24Q3 32 9 29" stroke="#50372d" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  </g>
+  <path d="M0 135H320" stroke="#366579" stroke-width="3"/>
+  <path d="M54 131Q87 75 120 131M200 131Q233 75 266 131" fill="none" stroke="#218b82" stroke-width="4"/>
+  <rect x="17" y="123" width="41" height="24" rx="4" fill="#2078ab"/>
+  <rect x="114" y="123" width="92" height="24" rx="4" fill="#189888"/>
+  <rect x="262" y="123" width="41" height="24" rx="4" fill="#2078ab"/>
+  <g id="paw" stroke="#aa784f" stroke-width="2.4" fill="#dfad75">
+    <rect x="95" y="116" width="33" height="25" rx="11"/>
+    <path d="M106 141V127M117 141V127" stroke-linecap="round"/>
+  </g>
+  <use href="#paw" transform="translate(320) scale(-1 1)"/>
+  <text x="160" y="193" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="bold" letter-spacing="3" fill="#135d62">LORIS</text>
+</svg>
