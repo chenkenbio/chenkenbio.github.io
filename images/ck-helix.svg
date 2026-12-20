@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512">
+  <title>CK DNA helix</title>
+  <defs>
+    <path id="stem" d="M18 10 C18 26 44 29 44 50 S18 74 18 90"/>
+    <path id="curve" d="M76 10 C53 10 19 29 19 50 S53 90 76 90"/>
+    <mask id="upper" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100">
+      <rect width="100" height="100" fill="white"/>
+      <path d="M76 10 C53 10 19 29 19 50" stroke="black" stroke-width="12" fill="none"/>
+    </mask>
+    <mask id="lower" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100">
+      <rect width="100" height="100" fill="white"/>
+      <path d="M44 50 C44 71 18 74 18 90" stroke="black" stroke-width="12" fill="none"/>
+    </mask>
+  </defs>
+  <g transform="translate(3 0)" fill="none" stroke-width="8" stroke-linecap="round">
+    <path d="M22 41H41 M19 50H44 M22 59H41" stroke="#235996" stroke-width="3"/>
+    <use href="#stem" stroke="#162d50" mask="url(#upper)"/>
+    <use href="#curve" stroke="#147edb" mask="url(#lower)"/>
+  </g>
+</svg>

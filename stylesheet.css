@@ -116,21 +116,17 @@ h2 {
   margin-bottom: 46px;
 }
 
-h1 + p, .contact {
+h1 + p, .section-heading + p, .contact {
   margin-top: 14px;
-}
-
-.work img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 8px;
 }
 
 .links {
   flex-wrap: wrap;
   font-size: 15px;
   gap: 3px 1.5em;
+  /* Hide the separator at the start of a wrapped row. */
+  overflow: clip;
+  overflow-clip-margin: 4px;
 }
 
 .links > * {
@@ -138,10 +134,7 @@ h1 + p, .contact {
   white-space: nowrap;
 }
 
-/* A separator at the start of a wrapped row falls outside the link list. */
 article .links {
-  overflow: clip;
-  overflow-clip-margin: 4px;
   margin-top: 3px;
 }
 
@@ -169,10 +162,6 @@ article .links {
 }
 
 .work {
-  display: grid;
-  grid-template-columns: 25% 1fr;
-  align-items: center;
-  gap: 30px;
   margin: 26px 0 36px;
 }
 
@@ -250,7 +239,6 @@ footer {
 @media (max-width: 700px) {
   body { padding: 0 20px; }
   header { margin-bottom: 28px; }
-  .work { gap: 20px; }
   .year { display: block; padding: 20px 0; }
   .year h2, .year-label { margin-bottom: 14px; }
   .year article + article { margin-top: 24px; }
@@ -259,17 +247,20 @@ footer {
 @media (max-width: 560px) {
   header { padding: 12px 0; }
   .brand { font-size: 0; }
-  .brand img { width: 38px; }
   nav a + a::before { margin: 0 12px; }
   .profile { margin-bottom: 34px; }
   .history p { flex-direction: column; }
-  .work { grid-template-columns: 1fr; margin: 22px 0 32px; gap: 16px; }
-  .work img { width: 205px; justify-self: center; }
+  .work { margin: 22px 0 32px; }
   .links { column-gap: 1.1em; }
   .links > * + *::before { width: 1.1em; }
   h1 { font-size: 29px; }
   h2 { font-size: 22px; }
   .section-heading a, .contact { font-size: 14px; }
+}
+
+@media (max-width: 389px) {
+  /* Let the two social links wrap together on narrow screens. */
+  .contact { max-width: 18em; }
 }
 
 @media (max-width: 360px) {
